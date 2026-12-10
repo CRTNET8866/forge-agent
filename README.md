@@ -58,6 +58,18 @@ flutter build apk --release --target-platform android-arm64
 | 局域网 Ollama | `http://192.168.x.x:11434/v1` | `qwen2.5:7b` |
 | 自建网关 | 你自己的地址 | 任意 |
 
+### 可选：和令牌工具配合，免手填 Key
+
+配套工具 [workbuddy-token-tool](https://github.com/search?q=workbuddy-token-tool) 能从本机客户端
+只读取出你自己的 access token。把取到的令牌放到手机的 `Download/wb-token.txt`：
+
+```bash
+adb push token.txt /sdcard/Download/wb-token.txt
+```
+
+App 启动时会自动读取它、写进对应的供应商配置，然后把文件删掉（只读一次，不留在下载目录）。
+不想要这个行为就把 `lib/services/store.dart` 里的 `_importTokenFile` 调用去掉。
+
 ## Shizuku（可选，但不是必需的）
 
 不装 Shizuku 也能用（`app` 身份 + 所有文件访问）；装了就能以 `shell` 跑 `pm`、`settings`、
