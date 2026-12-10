@@ -1,5 +1,7 @@
 # Forge Agent
 
+[![test](https://github.com/CRTNET8866/forge-agent/actions/workflows/test.yml/badge.svg)](https://github.com/CRTNET8866/forge-agent/actions/workflows/test.yml)
+
 > 跑在 Android 手机上的本地 AI Agent：能真实读写文件、执行 shell 命令、调用 HTTP，
 > 把活干完再汇报，而不是只给建议。Flutter + Kotlin，单 APK，无需 root。
 
