@@ -101,6 +101,12 @@ app/
 └─ test/          Dart 单测（目标状态机、工具函数）
 ```
 
+## 开发
+
+```bash
+bash scripts/check.sh        # pub get + analyze + test，一条命令跑完 CI 同款检查
+```
+
 ## 构建
 
 ```bash
