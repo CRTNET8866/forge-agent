@@ -60,7 +60,7 @@ flutter build apk --release --target-platform android-arm64
 
 ### 可选：和令牌工具配合，免手填 Key
 
-配套工具 [workbuddy-token-tool](https://github.com/search?q=workbuddy-token-tool) 能从本机客户端
+配套工具 [workbuddy-token-tool](https://github.com/CRTNET8866/workbuddy-token-tool) 能从本机客户端
 只读取出你自己的 access token。把取到的令牌放到手机的 `Download/wb-token.txt`：
 
 ```bash
